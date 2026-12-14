@@ -1,6 +1,6 @@
                                    import java.util.Scanner;
 
- class learningjava {
+      class learningjava {
 
 
     public static void main(String[] args) {
