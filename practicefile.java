@@ -1,5 +1,5 @@
                                                                                /*class practicefile{
-      public static void main(String args[]){
+           public static void main(String args[]){
 int standard = 12;
 String name = "Satyam swaraj";
 String place = "patna";
