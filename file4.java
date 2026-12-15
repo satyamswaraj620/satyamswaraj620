@@ -1,6 +1,6 @@
                                           /*
              Operators in java
-what is operators in math..?  + - * / 
+           what is operators in math..?  + - * / 
 
 7/3 = 
 remainder = 
